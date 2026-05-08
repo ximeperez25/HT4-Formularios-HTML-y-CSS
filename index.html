@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form action="#">
+        <h1>Formulario de Contacto</h1>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+
+        <label for="correo">Correo electrónico:</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+        <label for="curso">Curso:</label>
+        <select id="curso" name="curso">
+            <option value="html">4to bachillerato en Computación</option>
+            <option value="css">4to bachillerato en Ciencias y Letras</option>
+            <option value="javascript">4to bachillerato en Diseño Gráfico</option>
+            <option value="python">4to bachillerato en Magisterio</option>
+        </select>
+
+        <label for="comentarios">Comentarios:</label>
+        <textarea id="comentarios" name="comentarios" placeholder="Escribe aquí..."></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-image: url('https://i.pinimg.com/736x/ab/be/67/abbe672073ea4e222182db28cb1880bb.jpg');
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background-color: #6DA5A6;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid #2A6F6D;
+            box-shadow: 0 4px 10px  #2A6F6D;
+            width: 350px;
+        }
+
+        h1 {
+            color: #6E422C;
+            font-size: 24px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #6E422C;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #C6B3A0;
+            border-radius: 4px;
+            box-sizing: border-box; 
+            font-size: 14px;
+        }
+
+        textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            background-color: #885F42;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #6E422C;
+        }
